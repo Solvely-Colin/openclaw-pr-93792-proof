@@ -11,7 +11,12 @@
       "name": "after-node-approval-pending.png",
       "path": "images/after-node-approval-pending.png",
       "description": "After-fix Android setup-code proof showing Node Approval Pending."
+    },
+    {
+      "name": "logs.md",
+      "path": "logs.md",
+      "description": "Share-safe text proof log with commands, observed UI text, and sanitized gateway projection assertions."
     }
   ],
-  "redaction": "Share-safe screenshots only; no setup codes, tokens, raw API payloads, or private runtime state included."
+  "redaction": "Share-safe screenshots and logs only; no setup codes, tokens, raw API payloads, or private runtime state included."
 }

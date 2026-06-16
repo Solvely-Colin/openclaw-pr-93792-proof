@@ -1,13 +1,17 @@
 # OpenClaw PR #93792 Proof Artifacts
 
-External image proof for OpenClaw PR #93792.
+External proof artifacts for OpenClaw PR #93792.
 
-These screenshots are kept outside the OpenClaw product repository so the PR can reference visual proof without committing one-off proof media into the codebase.
+These screenshots and text proof logs are kept outside the OpenClaw product repository so the PR can reference real behavior proof without committing one-off proof artifacts into the codebase.
 
 ## Images
 
 - `images/before-permission-setup.png` - baseline proof showing Android incorrectly falling through to Permission Setup while node capability approval was still pending.
 - `images/after-node-approval-pending.png` - after-fix proof showing Android stopping at Node Approval Pending after setup-code pairing.
+
+## Logs
+
+- `logs.md` - share-safe text proof log with commands, observed UI text, and sanitized gateway projection assertions.
 
 ## Source
 
