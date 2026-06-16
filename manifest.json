@@ -1,0 +1,17 @@
+{
+  "project": "OpenClaw",
+  "pullRequest": "https://github.com/openclaw/openclaw/pull/93792",
+  "artifacts": [
+    {
+      "name": "before-permission-setup.png",
+      "path": "images/before-permission-setup.png",
+      "description": "Baseline Android setup-code proof before the fix."
+    },
+    {
+      "name": "after-node-approval-pending.png",
+      "path": "images/after-node-approval-pending.png",
+      "description": "After-fix Android setup-code proof showing Node Approval Pending."
+    }
+  ],
+  "redaction": "Share-safe screenshots only; no setup codes, tokens, raw API payloads, or private runtime state included."
+}
